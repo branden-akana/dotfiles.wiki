@@ -16,7 +16,7 @@ This page shows which packages I used to create a desktop without installing an 
 
 #### Power Settings
 used to control things like turning off the screen or automatically sleeping
-- 'powerkit`
+- `powerkit`
 
 #### Network Settings
 - `networkmanager`

@@ -5,6 +5,8 @@
 
 #### Mounting & installing Native Instrument .isos
 
+Native Access can be run through Wine.
+
 Installing products through Native Access (in Wine) will fail if it downloads an
 .iso and has to mount it (the mount program doesn't work in Wine). In this case,
 mount the .iso manually and install it.
